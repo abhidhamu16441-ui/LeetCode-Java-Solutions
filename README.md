@@ -23,6 +23,7 @@ LeetCode problems using Java.
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1 | Two Sum | Easy | [View](TwoSum.java) |
+| 2 | Add Two List | Medium | [View](Medium/AddTwoList.java) |
 
 ## Objective
 
