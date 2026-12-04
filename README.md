@@ -24,6 +24,7 @@ LeetCode problems using Java.
 |---|---------|------------|----------|
 | 1 | Two Sum | Easy | [View](TwoSum.java) |
 | 2 | Add Two List | Medium | [View](Medium/AddTwoList.java) |
+| 3 | Longest Substring Without Repeating Characters | Medium | [View](Medium/LongestSubstring.java) |
 
 ## Objective
 
