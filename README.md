@@ -25,7 +25,7 @@ LeetCode problems using Java.
 | 1 | Two Sum | Easy | [View](TwoSum.java) |
 | 2 | Add Two List | Medium | [View](Medium/AddTwoList.java) |
 | 3 | Longest Substring Without Repeating Characters | Medium | [View](Medium/lengthOfLongestSubstring.java) |
-| 4 | Median of Two Sorted Arrays | Hard | [View](Hard/MedianOfTwoSortedArrays.java) |
+| 4 | Median of Two Sorted Arrays | Hard | [View](Hard/004_MedianOfTwoSortedArrays.java) |
 
 ## Objective
 
